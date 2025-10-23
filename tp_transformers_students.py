@@ -195,7 +195,7 @@ class ScaledDotProductAttention(nn.Module):
                 K: torch.Tensor,
                 V: torch.Tensor,
                 causal_mask: torch.Tensor = None):
-        """ Compute the Dot Product Attention : Att_head_i = softmax(Q_i@K_i.T / d_head)@V_i """
+        """ Compute the Dot Product Attention : Att_head_i = softmax(Q_i@K_i.T / sqrt(d_head))@V_i """
 
         # Q: [batch_size, seq_len, d_head]
         # K: [batch_size, seq_len, d_head]
